@@ -9,5 +9,7 @@ package primerafinal.ortega.david;
  * @author dam
  */
 public class Clase2 {
-    
+    public void vi(){
+        System.out.println("PRODUCCION");
+    }
 }
